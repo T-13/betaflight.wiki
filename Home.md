@@ -1,3 +1,3 @@
 Welcome to the Team13 betaflight wiki!
 
-[FERI](https://feri.um.si/) Project specific resources can be found [here]().
+[FERI](https://feri.um.si/) student Drone project specific resources can be found [here](FERI-Drone).
